@@ -7,7 +7,7 @@ Hago aplicaciones que la gente usa todos los días, sobre todo la parte que se v
 
 [LinkedIn](https://www.linkedin.com/in/rebeca-insua-docampo/) · [reinsuadocampo@gmail.com](mailto:reinsuadocampo@gmail.com)
 
-**Español** · [English](#english)
+**Español** · [English](README.en.md)
 
 </div>
 
@@ -63,36 +63,3 @@ Una aplicación para gestionar una peluquería, con clientes, citas, empleados e
 
 </details>
 
----
-
-<a name="english"></a>
-
-<details>
-<summary><b>🇬🇧 English version</b></summary>
-
-## Hi, I'm Rebeca 👋
-
-**Software developer based in A Coruña, Spain.** I build applications people use every day, especially the part you see and touch: screens, forms, maps…
-
-### What I do
-
-I specialise in **frontend**, everything the user sees and uses: clear forms, screens that make sense and a fast experience.
-
-I also work on the **backend**, the hidden part that stores and moves the data, so I design both pieces with each other in mind, and what I build reaches people who use it every day.
-
-### Things I build on my own
-
-Almost everything I code outside work starts the same way: something in my daily life wastes my time or could work better. I research it, learn whatever I'm missing and solve it. Many of them end up being useful to other people too.
-
-- 📚 **[StoryGraph → Goodreads](https://github.com/rinsdoc/storygraph_to_goodreads)**: moves your book library between two reading apps, with no sign-up and without your data leaving your computer. **[Try it](https://rinsdoc.github.io/storygraph_to_goodreads/)**.
-- 🗓️ **[Shift Comparator](https://github.com/rinsdoc/comparador-turnos)**: I made it for my mum. She imports her monthly shift rota (PDF) and the app shows her shifts on a calendar, flags any changes and compares her stats with the team.
-- 🎮 **AION 2 Panel**: a desktop app that replaced my spreadsheet of daily tasks for an online game, ticking them off automatically while I play. *(Private code: get in touch if you'd like to see it.)*
-- ✂️ **[Lume](https://github.com/rinsdoc/App-Peluqueria)**: a hair salon management app: clients, appointments, staff and inventory.
-
-### Tech
-
-Angular · TypeScript · Tailwind CSS · Java · Spring Boot · Kafka · PostgreSQL · NestJS · Electron · Python · Docker
-
-📫 [LinkedIn](https://www.linkedin.com/in/rebeca-insua-docampo/) · [reinsuadocampo@gmail.com](mailto:reinsuadocampo@gmail.com)
-
-</details>
